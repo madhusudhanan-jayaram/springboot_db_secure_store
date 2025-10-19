@@ -1,0 +1,54 @@
+# Root .gitignore for Secure Data Store Project
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# Temporary files
+*.tmp
+*.temp
+
+# Build artifacts (covered by individual .gitignores but added for safety)
+**/target/
+**/dist/
+**/build/
+**/node_modules/
+
+# Security - Never commit these
+**/.env
+**/application-prod.properties
+**/application-production.properties
+**/*-prod.yml
+**/*-production.yml
+**/secrets.properties
+**/private-key*
+**/public-key*
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Documentation artifacts
+**/docs/build/
